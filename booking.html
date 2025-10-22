@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Now - Pixel Studio</title>
+  <link rel="stylesheet" href="css/homepage_css.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600|Comfortaa:400" rel="stylesheet">
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="header_container">
+    <div class="nav_bar">
+      <div class="logo_container">
+        <a href="index.html">
+          <img class="logo" src="images/TEHILLALOGO copy 1.png" alt="Pixel Studio Logo" />
+        </a>
+      </div>
+      <div class="nav_buttons">
+      <!--  <a href="booking.html" class="book_button">Book</a>-->
+        <div class="dropdown">
+          <button class="menu_button"> 
+            <img class="menu_icon" src="images/icons/list (1).png" alt="Menu">
+          </button>
+          <div class="dropdown-content">
+            <a class="drop_links" href="homepage.html#home">Home</a>
+            <a class="drop_links" href="homepage.html#about">About</a>
+            <a class="drop_links" href="homepage.html#portfolio">Projects</a>
+            <a class="drop_links" href="homepage.html#services">Services</a>
+           <!--  <a class="drop_links mobile-nav-item" href="booking.html">Book Now</a>-->
+            <a class="drop_links mobile-nav-item" href="login.html">Login</a>
+            <a class="drop_links mobile-nav-item" href="signup.html">Sign Up</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <button class="user_button">
+            <img src="images/icons/user.png" alt="user" class="user_icon">
+          </button>
+          <div class="dropdown-content_user">
+            <a href="login.html" class="login_button">Login</a>
+            <a href="signup.html" class="sign_up_button">Sign Up</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Booking Section -->
+  <section class="booking-section">
+    <div class="container">
+      <div class="booking-header">
+        <h1>Book Your Creative Session</h1>
+        <p class="description">Let's bring your vision to life. Fill out the form below and we'll get back to you within 24 hours.</p>
+      </div>
+      
+      <div class="booking-container">
+        <div class="booking-form-container">
+          <form id="booking-form" class="booking-form">
+            <div class="form-section">
+              <h3>Personal Information</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" name="lastName" required>
+                </div>
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number *</label>
+                  <input type="tel" id="phone" name="phone" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="company">Company/Organization</label>
+                <input type="text" id="company" name="company">
+              </div>
+            </div>
+            
+            <div class="form-section">
+              <h3>Project Details</h3>
+              <div class="form-group">
+                <label for="service">Service Required *</label>
+                <select id="service" name="service" required>
+                  <option value="">Select a service</option>
+                  <option value="video-production">Video Production</option>
+                  <option value="website-design">Website Design</option>
+                  <option value="animation">Animation</option>
+                  <option value="branding">Branding</option>
+                  <option value="consultation">Consultation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="budget">Budget Range</label>
+                  <select id="budget" name="budget">
+                    <option value="">Select budget range</option>
+                    <option value="under-1000">Under ZMW 1,000</option>
+                    <option value="1000-5000">ZMW 1,000 - ZMW 5,000</option>
+                    <option value="5000-10000">ZMW 5,000 - ZMW 10,000</option>
+                    <option value="10000-25000">ZMW 10,000 - ZMW 25,000</option>
+                    <option value="over-25000">Over ZMW 25,000</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="timeline">Project Timeline</label>
+                  <select id="timeline" name="timeline">
+                    <option value="">Select timeline</option>
+                    <option value="asap">ASAP</option>
+                    <option value="1-2-weeks">1-2 weeks</option>
+                    <option value="1-month">1 month</option>
+                    <option value="2-3-months">2-3 months</option>
+                    <option value="flexible">Flexible</option>
+                  </select>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="projectDescription">Project Description *</label>
+                <textarea id="projectDescription" name="projectDescription" rows="5" placeholder="Tell us about your project, goals, and any specific requirements..." required></textarea>
+              </div>
+            </div>
+            
+            <div class="form-section">
+              <h3>Preferred Meeting</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="meetingType">Meeting Type</label>
+                  <select id="meetingType" name="meetingType">
+                    <option value="video-call">Video Call</option>
+                    <option value="phone-call">Phone Call</option>
+                    <option value="in-person">In-Person</option>
+                    <option value="email">Email Discussion</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="preferredDate">Preferred Date</label>
+                  <input type="date" id="preferredDate" name="preferredDate">
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="preferredTime">Preferred Time</label>
+                <select id="preferredTime" name="preferredTime">
+                  <option value="">Select time</option>
+                  <option value="morning">Morning (9AM - 12PM)</option>
+                  <option value="afternoon">Afternoon (12PM - 5PM)</option>
+                  <option value="evening">Evening (5PM - 8PM)</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-section">
+              <div class="form-group">
+                <label for="additionalInfo">Additional Information</label>
+                <textarea id="additionalInfo" name="additionalInfo" rows="3" placeholder="Any additional details, questions, or special requirements..."></textarea>
+              </div>
+              
+              <div class="form-options">
+                <label class="checkbox-container">
+                  <input type="checkbox" name="newsletter">
+                  <span class="checkmark"></span>
+                  Subscribe to our newsletter for updates and creative tips
+                </label>
+              </div>
+            </div>
+            
+            <button type="submit" class="booking-submit-btn">Submit Booking Request</button>
+          </form>
+        </div>
+        
+        <div class="booking-info">
+          <div class="info-card">
+            <h3>What Happens Next?</h3>
+            <ul>
+              <li>We'll review your request within 24 hours</li>
+              <li>Our team will contact you to discuss details</li>
+              <li>We'll provide a customized quote</li>
+              <li>Schedule your creative session</li>
+            </ul>
+          </div>
+          
+          <div class="info-card">
+            <h3>Contact Information</h3>
+            <div class="contact-item">
+              <strong>Email: pixelstudio@gmail.com</strong> 
+            </div>
+            <div class="contact-item">
+              <strong>Phone:  +260 763 506 046</strong>
+            </div>
+            <div class="contact-item">
+              <strong>Office Hours: Mon-Fri, 9AM-6PM</strong> Mon-Fri, 9AM-6PM
+            </div>
+          </div>
+          
+          <div class="info-card">
+            <h3>Our Services</h3>
+            <div class="service-list">
+              <div class="service-item">
+                <strong>Video Production</strong>
+                <p>Professional video content creation</p>
+              </div>
+              <div class="service-item">
+                <strong>Website Design</strong>
+                <p>Responsive and modern web solutions</p>
+              </div>
+              <div class="service-item">
+                <strong>Animation</strong>
+                <p>Dynamic animations and motion graphics</p>
+              </div>
+              <div class="service-item">
+                <strong>Branding</strong>
+                <p>Complete brand identity development</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="logo_container">
+          <img class="logo" src="images/TEHILLALOGO copy 1.png" alt="Pixel Studio logo" />
+        </div>
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="homepage.html">Home Page</a></li>
+              <li><a href="homepage.html#about">About Us</a></li>
+              <li><a href="homepage.html#services">Our Services</a></li>
+              <li><a href="booking.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Stay Connected</h3>
+            <ul>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">LinkedIn</a></li>
+            </ul>
+          </div>
+         
+        </div>
+        <div class="footer-subscribe">
+          <h3>Subscribe</h3>
+          <p>Join our newsletter for updates on events and exclusive offers.</p>
+          <form class="subscribe-form">
+            <input type="email" placeholder="Enter your email" />
+            <button type="submit" class="btn btn-outline">Subscribe</button>
+          </form>
+          <p class="subscribe-notice">By subscribing, you agree to our Privacy Policy and consent to receive updates.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-info">
+          <p>&copy; Pixel Studio. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookies Settings</a>
+          </div>
+        </div>
+        <div class="social-icons">
+          <a href="#"><img src="images/socials/icon---facebook.svg" alt="Facebook" /></a>
+          <a href="#"><img src="images/socials/icon---instagram.svg" alt="Instagram" /></a>
+          <a href="#"><img src="images/socials/icon---x.svg" alt="X" /></a>
+          <a href="#"><img src="images/socials/icon---linkedin.svg" alt="LinkedIn" /></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
