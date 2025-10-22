@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/homepage_css.css">
+    <link rel="stylesheet" href="css/pixel_gallery.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600|Comfortaa:400" rel="stylesheet">
+    <title>Pixel Gallery - Pixel Studio</title>
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header_container">
+        <div class="nav_bar">
+            <div class="logo_container">
+                <a href="index.html">
+                    <img class="logo" src="images/TEHILLALOGO copy 1.png" alt="Pixel Studio Logo" />
+                </a>
+            </div>
+            <div class="nav_buttons">
+                <a href="booking.html" class="book_button">Book</a>
+                <div class="dropdown">
+                    <button class="menu_button"> 
+                        <img class="menu_icon" src="images/icons/list (1).png" alt="Menu">
+                    </button>
+                    <div class="dropdown-content">
+                        <a class="drop_links" href="homepage.html#home">Home</a>
+                        <a class="drop_links" href="homepage.html#about">About</a>
+                        <a class="drop_links" href="homepage.html#portfolio">Projects</a>
+                        <a class="drop_links" href="homepage.html#services">Services</a>
+                        <a class="drop_links mobile-nav-item" href="booking.html">Book Now</a>
+                        <a class="drop_links mobile-nav-item" href="login.html">Login</a>
+                        <a class="drop_links mobile-nav-item" href="signup.html">Sign Up</a>
+                    </div>
+                </div>
+                <div class="dropdown">
+                    <button class="user_button">
+                        <img src="images/icons/user.png" alt="user" class="user_icon">
+                    </button>
+                    <div class="dropdown-content_user">
+                        <a href="login.html" class="login_button">Login</a>
+                        <a href="signup.html" class="sign_up_button">Sign Up</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Gallery Header -->
+    <section class="gallery-header">
+        <div class="container">
+            <h1>Pixel Gallery</h1>
+            <p class="description">Explore our creative portfolio showcasing diverse multimedia content and innovative projects</p>
+        </div>
+    </section>
+
+    <!-- 3D Rotating Gallery 
+    <section class="rotating-gallery-section">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="wrapper">
+                <div class="inner" style="--quantity: 10;">
+                    <div class="card" style="--index: 0;--color-card: 142, 249, 252;">
+                        <img class="img" src="images/work/Free speech.png" alt="Free Speech Project">
+                    </div>
+                    <div class="card" style="--index: 1;--color-card: 142, 252, 204;">
+                        <img class="img" src="images/work/GBV flyer.png" alt="GBV Flyer Design">
+                    </div>
+                    <div class="card" style="--index: 2;--color-card: 142, 252, 157;">
+                        <img class="img" src="images/work/zut.jpg" alt="Zut Project">
+                    </div>
+                    <div class="card" style="--index: 3;--color-card: 215, 252, 142;">
+                        <img class="img" src="images/work/nandos.jpg" alt="Nandos Campaign">
+                    </div>
+                    <div class="card" style="--index: 4;--color-card: 252, 252, 142;">
+                        <img class="img" src="images/work/restaurant.png" alt="Restaurant Branding">
+                    </div>
+                    <div class="card" style="--index: 5;--color-card: 252, 208, 142;">
+                        <img class="img" src="images/work/WhatsApp Image 2025-05-20 at 10.39.39_4ece0475.jpg" alt="Creative Design">
+                    </div>
+                    <div class="card" style="--index: 6;--color-card: 252, 142, 142;">
+                        <img class="img" src="images/slider_images/wallhaven-1plq5g_3840x2160.png" alt="Digital Art">
+                    </div>
+                    <div class="card" style="--index: 7;--color-card: 252, 142, 239;">
+                        <img class="img" src="images/work/Free speech.png" alt="Speech Campaign">
+                    </div>
+                    <div class="card" style="--index: 8;--color-card: 204, 142, 252;">
+                        <img class="img" src="images/work/GBV flyer.png" alt="Awareness Campaign">
+                    </div>
+                    <div class="card" style="--index: 9;--color-card: 142, 202, 252;">
+                        <img class="img" src="images/work/restaurant.png" alt="Brand Identity">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Gallery Grid -->
+    <section class="gallery-grid-section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="web-design">Web Design</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+                <button class="filter-btn" data-filter="photoshoot">PhotoShoot</button>
+                <button class="filter-btn" data-filter="IT">IT Projects</button>
+                <button class="filter-btn" data-filter="visual showcase">Visual Showcase</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="branding">
+                    <img src="images/work/Free speech.png" alt="Free Speech Campaign">
+                    <div class="gallery-overlay">
+                        <h3>Free Speech Campaign</h3>
+                        <p>Branding & Design</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="branding">
+                    <img src="images/work/GBV flyer.png" alt="GBV Awareness Flyer">
+                    <div class="gallery-overlay">
+                        <h3>GBV Awareness</h3>
+                        <p>Social Impact Design</p>
+                    </div>
+                </div>
+
+                  <div class="gallery-item" data-category="branding">
+                    <img src="images/work/Text and image integration.png" alt="Poster">
+                    <div class="gallery-overlay">
+                        <h3>Innovation Poster</h3>
+                        <p>Poster</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="branding">
+                    <img src="images/work/restaurant.png" alt="Restaurant Poster">
+                    <div class="gallery-overlay">
+                        <h3>Restaurant Poster</h3>
+                        <p>Branding & Design</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="visual showcase">
+                    <img src="images/work/IMG_1653.webp" alt="Video Production">
+                    <div class="gallery-overlay">
+                        <h3>Scenery</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="branding">
+                    <img src="images/work/nandos.jpg" alt="Nandos Campaign">
+                    <div class="gallery-overlay">
+                        <h3>Nandos Campaign</h3>
+                        <p>Brand Marketing</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="visual showcase">
+                    <img src="images/work/zut.jpg" alt="Zut Animation">
+                    <div class="gallery-overlay">
+                        <h3>Zut Animation</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-category="branding">
+                    <img src="images/work/WhatsApp Image 2025-05-20 at 10.39.39_4ece0475.jpg" alt="Video Production">
+                    <div class="gallery-overlay">
+                        <h3>Advertisement Poster</h3>
+                        <p>Branding and Marketing</p>
+                    </div>
+                </div>
+
+                  <div class="gallery-item" data-category="branding">
+                    <img src="images/work/2b.png" alt="Video Production">
+                    <div class="gallery-overlay">
+                        <h3>Company poster</h3>
+                        <p>Branding & Design</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="visual showcase">
+                    <img src="images/work/IMG_1647.webp" alt="Video Production">
+                    <div class="gallery-overlay">
+                        <h3>Scenery</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+
+                
+
+                <div class="gallery-item" data-category="branding">
+                    <img src="images/work/2dpng.png" alt="Video Production">
+                    <div class="gallery-overlay">
+                        <h3>Company poster</h3>
+                        <p>Branding & Design</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="visual showcase">
+                    <img src="images/work/field.jpg" alt="visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Scenery</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/PXL_20250228_092819742.PORTRAIT.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Potrait</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/PXL_20250228_092911185.PORTRAIT.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Potrait</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="visual showcase">
+                    <img src="images/work/PXL_20250207_163113894.RAW-01.COVER.jpg" alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Scenery</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+                
+                  <div class="gallery-item" data-category="visual showcase">
+                    <img src="images/work/PXL_20250305_095033976~2.jpg"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Scenery</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="visual showcase">
+                    <img src="images/work/station.jpg"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Cinematics</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+
+                   <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/PXL_20250228_101049359.PORTRAIT.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/PXL_20250228_092621357.PORTRAIT.ORIGINAL.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Group Photo</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/PXL_20250228_092623183.PORTRAIT.ORIGINAL.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Group Photo</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/WhatsApp Image 2025-03-29 at 09.25.00_65d37c50.jpg"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Photoshoot</p>
+                    </div>
+
+                </div> <div class="gallery-item" data-category="visual showcase">
+                    <img src="images/work/IMG_1661.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Scenery</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/hoodie.jpg"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/hoodieszn.jpg"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+                
+
+                 <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/PXL_20250228_094646344.PORTRAIT.ORIGINAL.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Scenery</h3>
+                        <p>Visual Showcase</p>
+                    </div>
+                </div>
+                
+                 <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/PXL_20250228_095857477.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="photoshoot">
+                    <img src="images/work/PXL_20250228_100045059.PORTRAIT.webp"  alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Photoshoot</p>
+                    </div>
+                </div>
+
+              <div class="gallery-item" data-category="video">
+                    <video controls src="images/work/videos/IMG_1655.MOV" alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Vid</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="video">
+                    <video controls src="images/work/videos/IMG_1658.MOV" alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Video</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="video">
+                    <video controls src="images/work/copy_A14985DB-8373-4D9E-8F22-7DAB6664ED46.MOV" alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Advertisement</h3>
+                        <p>video</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="video">
+                    <video controls src="images/work/videos/2024_04_22_14_29_IMG_7141.MOV" alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Zambia Ict</h3>
+                        <p>Video</p>
+                    </div>
+                </div>
+
+                
+
+                <div class="gallery-item" data-category="video">
+                    <video controls src="images/work/videos/IMG_1660.MOV" alt="Visual showcase">
+                    <div class="gallery-overlay">
+                        <h3>Inspo</h3>
+                        <p>Video</p>
+                    </div>
+                </div>
+           
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="gallery-cta">
+        <div class="container">
+            <h2>Ready to Create Something Amazing?</h2>
+            <p>Let's bring your vision to life with our creative expertise</p>
+            <a href="booking.html" class="cta-button">Start Your Project</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo_container">
+                    <img  class="logo" src="images/TEHILLALOGO copy 1.png" alt="Pixel Studio logo" />
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="homepage.html">Home Page</a></li>
+                            <li><a href="homepage.html#about">About Us</a></li>
+                            <li><a href="homepage.html#services">Our Services</a></li>
+                            <li><a href="booking.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Stay Connected</h3>
+                        <ul>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Twitter</a></li>
+                            <li><a href="#">LinkedIn</a></li>
+                        </ul>
+                    </div>
+                    
+                </div>
+                <div class="footer-subscribe">
+                    <h3>Subscribe</h3>
+                    <p>Join our newsletter for updates on events and exclusive offers.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Enter your email" />
+                        <button type="submit" class="btn btn-outline">Subscribe</button>
+                    </form>
+                    <p class="subscribe-notice">By subscribing, you agree to our Privacy Policy and consent to receive updates.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-info">
+                    <p>&copy; Pixel Studio. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookies Settings</a>
+                    </div>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><img src="images/socials/icon---facebook.svg" alt="Facebook" /></a>
+                    <a href="#"><img src="images/socials/icon---instagram.svg" alt="Instagram" /></a>
+                    <a href="#"><img src="images/socials/icon---x.svg" alt="X" /></a>
+                    <a href="#"><img src="images/socials/icon---linkedin.svg" alt="LinkedIn" /></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
