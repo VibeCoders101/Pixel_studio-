@@ -1,0 +1,165 @@
+.portfolio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #bfceda30;
+}
+
+.slider {
+  height: 400px;
+  margin: auto;
+  position: relative;
+  width: 100%;
+  max-width: 1400px;
+  overflow: hidden;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(350px * 30);
+  animation: scroll 20s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-300px * 9)); /* Move by half the total width */
+  }
+}
+
+.slide-track:hover {
+  animation-play-state: paused; /* Pause animation on hover */
+}
+
+.slide {
+  height: 400px;
+  width: 350px;
+  min-width: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 100px;
+}
+
+.slider_img {
+  width: 55%;
+  height: auto;
+  transition: transform 0.5s ease; /* Smooth transition for hover effect */
+}
+
+.slider_img:hover {
+  transform: scale(0.9) translateZ(20px); /* Enlarge and add depth on hover */
+}
+
+.slider::before,
+.slider::after {
+  background: linear-gradient(to right, rgba(255, 255, 255, 1) -30%, rgba(255, 255, 255, 0) 19%);
+  content: "";
+  height: 100%;
+  position: absolute;
+  width: 27%;
+  z-index: 2;
+}
+
+.slider::before {
+  left: 0;
+  top: 0;
+}
+
+.slider::after {
+  right: 0;
+  top: 0;
+  transform: rotateZ(180deg); /* Flip the gradient for the right side */
+}
+
+.portfolio .gallery_button {
+  display: block;
+  margin: 0 auto; /* Center horizontally */
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 1024px) {
+  .slider {
+    height: 350px;
+    max-width: 900px;
+  }
+
+  .slide {
+    height: 350px;
+    width: 300px;
+    min-width: 300px;
+  }
+
+  .slide-track {
+    width: calc(300px * 30);
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(calc(-300px * 9));
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .slider {
+    height: 300px;
+    max-width: 500px;
+  }
+
+  .slide {
+    height: 300px;
+    width: 250px;
+    min-width: 250px;
+  }
+
+  .slide-track {
+    width: calc(250px * 30);
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(calc(-250px * 9));
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .slider {
+    height: 250px;
+    max-width: 320px;
+  }
+
+  .slide {
+    height: 250px;
+    width: 200px;
+    min-width: 200px;
+  }
+
+  .slide-track {
+    width: calc(200px * 30);
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(calc(-200px * 9));
+    }
+  }
+
+  .portfolio-container {
+    width: 100%;
+    margin-top: 30px;
+  }
+}
